@@ -1,0 +1,48 @@
+name: smartboard_ai
+description: "SmartBoard AI — a complete Flutter Android smart-whiteboard app with drawing, import, AI assistant, media and presentation tools."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.5
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+  http: ^1.4.0
+  uuid: ^4.5.2
+  intl: ^0.20.2
+  image: 4.5.4
+  archive: ^4.0.7
+  xml: ^6.6.1
+  mime: ^2.0.0
+  pdf: ^3.11.3
+  file_picker: ^10.3.3
+  image_picker: ^1.2.0
+  flutter_colorpicker: ^1.1.0
+  math_expressions: ^3.1.0
+  flutter_math_fork: ^0.7.4
+  record: ^6.1.2
+  audioplayers: ^6.5.1
+  video_player: ^2.10.0
+  permission_handler: ^12.0.1
+  share_plus: ^11.0.0
+  flutter_svg: ^2.2.1
+  screenshot: ^3.0.0
+  cross_file: ^0.3.4
+  device_info_plus: ^12.3.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
